@@ -1,0 +1,410 @@
+{
+  "kind": "barthes-web-app-verification",
+  "createdAt": "2026-11-02T19:28:16-05:00",
+  "baselineCommit": "09cba56914c05f4cda36d63d2b35fd946cef92f4",
+  "sourceInventoryScope": "Changed/new maintained source, tests and documentation before this receipt; excludes this receipt, ignored env/dependencies/builds and operational test-results.",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 230,
+      "sha256": "86c483a00218bc2715b0b80089830b7c3b82da0c69cffa7659b9dc0e7070f0bf"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10594,
+      "sha256": "a6c1bf4fef6706d77aa35510511e62d8d7fe9b65ba9d59226006b2d7b31c45a7"
+    },
+    {
+      "path": "docs/web-app.md",
+      "bytes": 12226,
+      "sha256": "d47f6943d7d2a8b90081893c3bf298ed4d95247d1bc0500c5601810a223a0078"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1032,
+      "sha256": "6b52f8ea6e470dcbd447846bae649bc6c477caa63dec0a6032f5bb9d34525bea"
+    },
+    {
+      "path": "public/workspace.css",
+      "bytes": 13587,
+      "sha256": "e064318a47610a7c52a847e942309bc569018fcf593e62910839e18d3859938b"
+    },
+    {
+      "path": "src/app/api/auth/callback/route.ts",
+      "bytes": 1500,
+      "sha256": "d4a147a5c5e75c57d3e52a20ca388ef07e24b915c173b6b14aa61643e6380c85"
+    },
+    {
+      "path": "src/app/api/auth/login/route.ts",
+      "bytes": 975,
+      "sha256": "97c63a14b1e35b72432beab9ed2e7576114f8672b61cd7f758c7f083693f7a30"
+    },
+    {
+      "path": "src/app/api/auth/logout/route.ts",
+      "bytes": 705,
+      "sha256": "4288e3b540214302e5d2e0c38d3b51d021e8376a1cc5122bfc6802f9010f8d27"
+    },
+    {
+      "path": "src/app/api/auth/session/route.ts",
+      "bytes": 919,
+      "sha256": "ddb5d96559b7aa9eb74da87ca0d1618499b64bc7204c0096096723174a07fb5f"
+    },
+    {
+      "path": "src/app/api/workspace/channels/[id]/publish/route.ts",
+      "bytes": 975,
+      "sha256": "da9edc196625c9eaf021c30dea0e0eeadeb7c1920c5cc0de5dc0504a9f6c20dc"
+    },
+    {
+      "path": "src/app/api/workspace/channels/[id]/route.ts",
+      "bytes": 578,
+      "sha256": "275ff024e212c19cf02f61346f229ffa96fc4b089fac213ffaf6a279cda33ff5"
+    },
+    {
+      "path": "src/app/api/workspace/channels/route.ts",
+      "bytes": 857,
+      "sha256": "c618a8d76f2e06fef12bb6b1682edf8380d0e6ef04de63dea708230548844d22"
+    },
+    {
+      "path": "src/app/api/workspace/state/route.ts",
+      "bytes": 980,
+      "sha256": "3906faee60fe4349f09abc6164c41e99278521289688c9e8cefd2fa2fb8cbc75"
+    },
+    {
+      "path": "src/app/my/page.tsx",
+      "bytes": 143,
+      "sha256": "94338a7f0246cec4f26618fa13f351509c98370185cfe8f2eae24c0e3b37ba23"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "bytes": 88,
+      "sha256": "45c084ea3b9d5b072c3fcd1b827a22c2c01adebf545cf7ae3c012c0d7bd84996"
+    },
+    {
+      "path": "src/app/workspace/[channel]/page.tsx",
+      "bytes": 277,
+      "sha256": "0c0c34ea705864725651cdd2f1022c4b2b53b3ebd13a6d1490d027eecb1cf685"
+    },
+    {
+      "path": "src/lib/folder/browser.ts",
+      "bytes": 9215,
+      "sha256": "d424f857bab97ad69a1253f7a737c6ebe6fec93a8f1668f468a8e9d41f103568"
+    },
+    {
+      "path": "src/lib/folder/model.ts",
+      "bytes": 10238,
+      "sha256": "40c7b3cd7793fb747f3113bdc737dc1896066ba015db6c1708877e9dc3839e6e"
+    },
+    {
+      "path": "src/lib/folder/types.ts",
+      "bytes": 1022,
+      "sha256": "a350b16731c7795e5cfea1c99760fd2153927da6926a8e0249451e81730b5bd7"
+    },
+    {
+      "path": "src/lib/web-arena.ts",
+      "bytes": 15116,
+      "sha256": "6d326db58e4d12dbd4c59b35354e3985c24621f53a283ef71aee1d3166ffe2a9"
+    },
+    {
+      "path": "src/lib/web-auth.ts",
+      "bytes": 8942,
+      "sha256": "6b7109bbae24f1995e69c76c77aeeea196d09abcaf5af234355064412e845381"
+    },
+    {
+      "path": "src/lib/web-http.ts",
+      "bytes": 2898,
+      "sha256": "27d29b04ee0a7ec8187e316d69247fc0dcd72a3548c7cff847b750067311795f"
+    },
+    {
+      "path": "src/lib/web-store.ts",
+      "bytes": 1989,
+      "sha256": "ae5f11c555f794b0f7380f5a7f1a0b2cbd5d2c0ed73bfc1f42647c2673b45454"
+    },
+    {
+      "path": "src/workspace-folder/FolderPanel.tsx",
+      "bytes": 5468,
+      "sha256": "4f6457f87988ec8c5500b096847ce051261fe506c5dba2f2bc6614733c4cbca5"
+    },
+    {
+      "path": "src/workspace/Dashboard.tsx",
+      "bytes": 4746,
+      "sha256": "a107abba8425bd673be7c8bdb268a615d34921fb6a0368d4cc9069f9113dfa6f"
+    },
+    {
+      "path": "src/workspace/Home.tsx",
+      "bytes": 692,
+      "sha256": "12c8c63d325b4bbaa1dc42e87c1370d0b95c0eccc075c6d5f820d796b30bdde8"
+    },
+    {
+      "path": "src/workspace/Recovery.tsx",
+      "bytes": 1610,
+      "sha256": "dbf7f7772e40ae71a9305a8281bb595d693e23378eb1333b4b792acee82927bd"
+    },
+    {
+      "path": "src/workspace/Shell.tsx",
+      "bytes": 4149,
+      "sha256": "b282cc0c2ead51aeade51bd8dd839e8267128c60271a005a83dad2dcdf05f566"
+    },
+    {
+      "path": "src/workspace/Workspace.tsx",
+      "bytes": 22535,
+      "sha256": "8376e2bca1519d7071b67f35bc284e1538e49d9d147a5c7dfb7677c58ab0a115"
+    },
+    {
+      "path": "src/workspace/model.ts",
+      "bytes": 7790,
+      "sha256": "e58f3e864cb4fecaf984dcb7fa3a4683a176d8c2909192919f31e5960859072e"
+    },
+    {
+      "path": "src/workspace/useAccount.ts",
+      "bytes": 8405,
+      "sha256": "bf6cd4c16602e6df82cda32ea40056bb48aa21168679106a68b01c7433ea369e"
+    },
+    {
+      "path": "supabase/README.md",
+      "bytes": 2997,
+      "sha256": "fcf0cdf99ca241a1dc3d05d66a3790e28aeee1a3b78f4a1b04b48bec5860205c"
+    },
+    {
+      "path": "supabase/functions/barthes-workspace/deno.json",
+      "bytes": 36,
+      "sha256": "671920f9e86e8620695b89c0328206cb79c2ae66dd7bf466a0644e20d1cfd9f1"
+    },
+    {
+      "path": "supabase/functions/barthes-workspace/handler.ts",
+      "bytes": 5190,
+      "sha256": "95595a5d4ef21ea26cb141c346a674ce68495e3d58e10b2477331605c13c8df2"
+    },
+    {
+      "path": "supabase/functions/barthes-workspace/index.ts",
+      "bytes": 264,
+      "sha256": "3fe3478e7e3e135e0c34a8c0caccf05cc5b801f24567f64aeb29f5ab5664f21e"
+    },
+    {
+      "path": "supabase/migrations/20261103001343_web_workspace.sql",
+      "bytes": 3402,
+      "sha256": "b8918dd5bb920853a0b9f1311b4e7c2b276c4373abe96b36d5d0f12315ec897d"
+    },
+    {
+      "path": "supabase/tests/web_workspace_access.sql",
+      "bytes": 1750,
+      "sha256": "93111cbafe4f71e3c1a0b3b64175233ad7d9ac2b47db3c166600bb73f18f21a1"
+    },
+    {
+      "path": "tests/browser/web-api-smoke.mjs",
+      "bytes": 3018,
+      "sha256": "2d4c0b616b3c19d669ca22f7ee4cd8e9d8668683eb655f216e8c5cdec2bfceeb"
+    },
+    {
+      "path": "tests/browser/web-journey.mjs",
+      "bytes": 12383,
+      "sha256": "5b8740c80f1228a44393a5d403c859f6afda52a4651b14d614816934e7f0f968"
+    },
+    {
+      "path": "tests/web/backend-account.test.ts",
+      "bytes": 4053,
+      "sha256": "a2d58d19ee65e2b6b1c54aabfe8ff762af63cba9ac41f106a763dafe3b65df77"
+    },
+    {
+      "path": "tests/web/backend-arena.test.ts",
+      "bytes": 9069,
+      "sha256": "9737be22419e92b3d4a892d3669fc93582f69b39332f1d8249bb427c05e6e576"
+    },
+    {
+      "path": "tests/web/backend-auth.test.ts",
+      "bytes": 8041,
+      "sha256": "48c4ff0bf7417f212c72f80c5fcbdeefc77e94a9932bbe9846bd4d72f6962691"
+    },
+    {
+      "path": "tests/web/cloud.test.ts",
+      "bytes": 3493,
+      "sha256": "3155c4a936b8bcce72d95e212ea30977440c8f5149342f728d286fe70287f9d6"
+    },
+    {
+      "path": "tests/web/folder.test.ts",
+      "bytes": 9368,
+      "sha256": "9f195de77d50573534e4a13c245b15a0875a5bf759e7bdcd70eb4f598ec7ca1d"
+    },
+    {
+      "path": "tests/web/frontend-model.test.ts",
+      "bytes": 3945,
+      "sha256": "6c52fe83a9dcac9a4cd711e6b3cec2f493b582347b9f130d9cd4c43469ee82b2"
+    }
+  ],
+  "checks": {
+    "automatedTests": 206,
+    "automatedFailures": 0,
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "browserWeb": {
+      "web": {
+        "ok": true,
+        "checks": [
+          {
+            "name": "login-first home and channel entry",
+            "status": "passed"
+          },
+          {
+            "name": "dashboard shows multiple nets and visibility",
+            "status": "passed"
+          },
+          {
+            "name": "editor saves an unpublished draft to account and reload restores it",
+            "status": "passed"
+          },
+          {
+            "name": "link insertion and escaped Markdown preview",
+            "status": "passed"
+          },
+          {
+            "name": "manual review publishes existing identity and removes successful draft",
+            "status": "passed"
+          },
+          {
+            "name": "publication conflict preserves local draft and resolves through a fresh review",
+            "status": "passed"
+          },
+          {
+            "name": "new note publication and read-only protection",
+            "status": "passed"
+          },
+          {
+            "name": "account refresh cannot replace an edit made during the request",
+            "status": "passed"
+          },
+          {
+            "name": "dark theme, mobile fit, backup download and invalid import preserve work",
+            "status": "passed"
+          },
+          {
+            "name": "private workspace has no anonymous reader link and net switch preserves pending drafts",
+            "status": "passed"
+          },
+          {
+            "name": "account switch freezes saves and preserves owner-scoped drafts",
+            "status": "passed"
+          }
+        ],
+        "publishedMockWrites": 3
+      },
+      "errors": []
+    },
+    "browserReader": {
+      "ok": true,
+      "initialReaderMs": 2370,
+      "elapsedMs": 26377,
+      "checks": [
+        {
+          "name": "fresh HLC reader: 34 pages, one current reading surface",
+          "status": "passed",
+          "ms": 7745
+        },
+        {
+          "name": "authored link adds one history entry; Back/Forward preserves branch",
+          "status": "passed",
+          "ms": 655
+        },
+        {
+          "name": "breadcrumb return preserves future; new hyperlink replaces that branch",
+          "status": "passed",
+          "ms": 1935
+        },
+        {
+          "name": "G toggles graph/read without adding history or changing URL",
+          "status": "passed",
+          "ms": 1686
+        },
+        {
+          "name": "Index jump visits a page without inventing a traveled edge",
+          "status": "passed",
+          "ms": 1380
+        },
+        {
+          "name": "theme, reduced frame, saved view and Zen recovery",
+          "status": "passed",
+          "ms": 2595
+        },
+        {
+          "name": "graph filters preserve recoverable empty state and local-neighbor view",
+          "status": "passed",
+          "ms": 2588
+        },
+        {
+          "name": "title/date/path/shuffle arrangements and keyboard density control",
+          "status": "passed",
+          "ms": 1518
+        },
+        {
+          "name": "held zoom stops after pointer release",
+          "status": "passed",
+          "ms": 2873
+        },
+        {
+          "name": "reduced motion supports immediate graph/read recovery",
+          "status": "passed",
+          "ms": 537
+        },
+        {
+          "name": "mobile Arrange panel and hidden-bar reveal remain usable",
+          "status": "passed",
+          "ms": 2864
+        }
+      ]
+    },
+    "realHttp": {
+      "ok": true,
+      "checks": [
+        {
+          "name": "anonymous session summary contains no token",
+          "status": "passed"
+        },
+        {
+          "name": "anonymous private routes fail closed",
+          "status": "passed"
+        },
+        {
+          "name": "canonical origin reaches authentication; foreign origin is rejected",
+          "status": "passed"
+        },
+        {
+          "name": "OAuth entry issues PKCE and browser-bound transaction cookie",
+          "status": "passed"
+        },
+        {
+          "name": "unbound callback clears transaction and reports expiry",
+          "status": "passed"
+        }
+      ]
+    },
+    "livePrivateAccess": [
+      {
+        "path": "/rest/v1/web_workspaces?select=user_id&limit=1",
+        "status": 401,
+        "error": "permission denied for table web_workspaces"
+      },
+      {
+        "path": "/rest/v1/web_publication_locks?select=user_id&limit=1",
+        "status": 401,
+        "error": "permission denied for table web_publication_locks"
+      },
+      {
+        "path": "/functions/v1/barthes-workspace",
+        "status": 401,
+        "error": "Sign in with Are.na."
+      }
+    ],
+    "database": "private grants, revision CAS and exclusive account-scoped publication leases passed; SQL fixtures rolled back"
+  },
+  "cloud": {
+    "migration": "20261103001343_web_workspace",
+    "edgeFunction": "barthes-workspace",
+    "edgeVersion": 1,
+    "edgeStatus": "ACTIVE"
+  },
+  "unverified": [
+    "Are.na web callback registration and full OAuth consent/token exchange",
+    "Authenticated live cloud draft save/restore and live web publication",
+    "Native directory-picker permission and real filesystem UI round trip",
+    "Physical mobile devices and non-Chromium browser acceptance"
+  ],
+  "deployment": "Pending at this receipt; exact deployment/commit recorded in the requesting note and project hub."
+}
