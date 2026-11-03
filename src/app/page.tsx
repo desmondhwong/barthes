@@ -1,2 +1,2 @@
-import { redirect } from 'next/navigation';
-export default function Home() { redirect('/s/hlc'); }
+import Home from '@/workspace/Home';
+export default function Page() { return <Home/>; }

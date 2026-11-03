@@ -10,7 +10,7 @@
     "start": "next start --hostname 127.0.0.1",
     "typecheck": "tsc --noEmit && tsc -p packages/obsidian/tsconfig.json",
     "build:obsidian": "node tools/build-obsidian.mjs",
-    "test": "node --import tsx --test tests/content/*.test.ts tests/database/*.test.ts tests/routing/*.test.ts tests/sync/*.test.ts && node --test tests/reader/*.test.mjs tests/obsidian/controller.test.mjs"
+    "test": "node --import tsx --test tests/content/*.test.ts tests/database/*.test.ts tests/routing/*.test.ts tests/sync/*.test.ts tests/web/*.test.ts && node --test tests/reader/*.test.mjs tests/obsidian/controller.test.mjs"
   },
   "engines": {
     "node": "22.x"
