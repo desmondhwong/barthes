@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>hyphaeon / Network</title>
+  <link rel="icon" href="data:,">
+  <script>
+    if (location.pathname.endsWith('/v2')) {
+      const base = document.createElement('base');
+      base.href = location.pathname + '/';
+      document.head.append(base);
+    }
+    try { document.documentElement.dataset.theme = localStorage.getItem('barthes.v2.appearance') || 'system'; } catch {}
+  </script>
+  <link rel="stylesheet" href="./workspace.css">
+  <link rel="stylesheet" href="./field.css">
+  <link rel="stylesheet" href="./reader.css">
+  <link rel="stylesheet" href="./commands.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./reader.js"></script>
+  <script defer src="./field.js"></script>
+  <script defer src="./commands.js"></script>
+  <script defer src="./workspace.js"></script>
+</head>
+<body>
+  <a class="skip" id="skip" href="#surface">Skip to work</a>
+  <header id="frame">
+    <nav class="path" aria-label="Reading path" id="path"></nav>
+    <div class="tools">
+      <button id="view-trigger" aria-haspopup="dialog">View</button>
+      <button id="command-trigger" aria-haspopup="dialog">Commands <kbd></kbd></button>
+    </div>
+  </header>
+  <button id="reveal" hidden>Menu</button>
+  <div id="area">
+    <main id="surface" tabindex="-1" aria-label="Work surface"></main>
+    <aside id="pinned" hidden aria-label="Pinned inspection"></aside>
+  </div>
+  <dialog id="options" aria-labelledby="options-title" class="panel"><div class="panel-head"><h2 id="options-title">View</h2><button data-close>Close</button></div><div class="panel-body"></div></dialog>
+  <dialog id="inspection" aria-labelledby="inspection-title" class="panel"><div class="panel-head"><h2 id="inspection-title">Inspect</h2><button data-close>Close</button></div><div class="panel-body"></div></dialog>
+  <div class="sr" id="announcement" role="status" aria-live="polite"></div>
+  <noscript>Enable JavaScript to open the sample workspace.</noscript>
+</body>
+</html>
